@@ -32,7 +32,7 @@ export default function APIArchitecture() {
         <div className="mb-8">
           <p className="text-xs font-semibold text-slate-400 uppercase tracking-widest mb-2">Strategy 2026 | Product Strategy H1 2026</p>
           <h1 className="text-2xl font-bold text-slate-800 leading-snug">
-            <span className="text-slate-400">Off-the-shelf AI, Neno-controlled. </span>
+            <span className="text-slate-400">Speed-to-market by being interface agnostic. </span>
             We expose data and functions through a controlled AI layer built on commodity models. Any surface — WhatsApp, Slack, our own UI — becomes a plug-in, not the product.
           </h1>
         </div>
